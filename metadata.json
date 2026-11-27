@@ -1,0 +1,8 @@
+{
+  "name": "Evolution Careers",
+  "description": "Employment services, career counselling, technical upskilling, industry internships, digital growth solutions, and verified placement pathways across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

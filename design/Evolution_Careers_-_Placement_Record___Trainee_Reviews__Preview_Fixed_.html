@@ -1,0 +1,915 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Evolution Careers - Placement Record &amp; Trainee Reviews</title>
+<!-- Tailwind CSS CDN with forms and container queries plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Font Awesome Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<!-- Google Fonts: Inter, Plus Jakarta Sans, Caveat -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+          },
+          colors: {
+            brand: {
+              orange: '#f95721',
+              'orange-hover': '#e04815',
+              blue: '#2563eb',
+              'blue-dark': '#1e40af',
+              navy: '#0b132b',
+              'navy-card': '#071630',
+              'soft-bg': '#f8fafc',
+            }
+          }
+        }
+      }
+    };
+  </script>
+<!-- Custom Typography & Effect Styles -->
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #1e293b;
+      background-color: #ffffff;
+    }
+    .handwriting {
+      font-family: 'Caveat', cursive;
+    }
+    .shadow-subtle {
+      box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+    }
+    .shadow-card-hover {
+      transition: all 0.25s ease-in-out;
+    }
+    .shadow-card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px -4px rgba(37, 99, 235, 0.1), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-orange-100 selection:text-brand-orange min-h-screen">
+<!-- BEGIN: MainHeader -->
+<header class="w-full bg-white border-b border-slate-100 sticky top-0 z-50 shadow-sm" data-purpose="primary-navbar">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 flex items-center justify-center shrink-0">
+<svg class="w-10 h-10" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 7L20 27L32 7" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"></path>
+<path d="M13 8L20 21L27 8" stroke="#ea580c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path>
+<path d="M20 27V35" stroke="#0284c7" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="text-xl font-extrabold tracking-tight text-slate-900 leading-none">EVOLUTION <span class="text-[#ea580c]">CAREERS</span></span>
+<span class="text-[9px] font-bold tracking-widest text-slate-400 mt-1 uppercase">SKILLS TODAY. BETTER TOMORROW.</span>
+</div>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+<a class="hover:text-brand-blue transition-colors" href="#">Home</a>
+<a class="hover:text-brand-blue transition-colors" href="#">About</a>
+<div class="relative group">
+<button class="flex items-center gap-1.5 hover:text-brand-blue transition-colors focus:outline-none">
+<span class="">Services</span>
+<i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-brand-blue transition-transform duration-200 group-hover:rotate-180"></i>
+</button>
+</div>
+<a class="hover:text-brand-blue transition-colors" href="#">Careers</a>
+<a class="hover:text-brand-blue transition-colors" href="#">Contact</a>
+</nav>
+<!-- Header CTA Button -->
+<div class="flex items-center">
+<a class="inline-flex items-center justify-center px-6 py-2.5 rounded-md text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-sm transition-all duration-200 gap-2" href="#contact">
+<span class="">Enquire Now</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+</div>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<main>
+<!-- BEGIN: HeroSection -->
+<section class="relative pt-6 pb-12 overflow-hidden bg-gradient-to-b from-blue-50/40 via-white to-transparent" data-purpose="hero">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Breadcrumb Navigation -->
+<nav class="flex items-center space-x-2 text-xs font-semibold text-slate-400 mb-6">
+<a class="hover:text-slate-600 transition-colors" href="#">Home</a>
+<i class="fa-solid fa-chevron-right text-[9px] text-slate-300"></i>
+<span class="text-brand-blue font-medium">Placement Record &amp; Trainee Reviews</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Hero Left Column: Copy & Actions -->
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-blue-100/70 border border-blue-200 text-brand-blue text-xs font-bold tracking-wide uppercase">
+            PLACEMENT RECORD &amp; TRAINEE REVIEWS
+          </div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.12]">
+            Real Opportunities.<br>
+<span class="text-brand-blue">Real Success Stories.</span>
+</h1>
+<p class="text-base sm:text-lg text-slate-600 max-w-xl font-normal leading-relaxed">
+            Our training, career guidance, and placement support have helped trainees and professionals move closer to meaningful career opportunities across diverse industries.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-md transition-all gap-2" href="#placement-process">
+<span class="">Explore Placement Opportunities</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+<a class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm font-bold text-slate-700 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all gap-2.5 shadow-sm" href="#contact">
+<i class="fa-regular fa-comment-dots text-brand-blue text-base"></i>
+<span class="">Talk to Our Placement Team</span>
+</a>
+</div>
+</div>
+<!-- Hero Right Column: Graphic Visual with Graduate & Overlays -->
+<div class="lg:col-span-5 relative mt-6 lg:mt-0 flex justify-center">
+<div class="relative w-full max-w-[430px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100">
+<img alt="Confident university graduate with official appointment letter celebrating career placement" class="w-full h-[460px] object-cover object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX-hSj4Uf7OK_TLEwR5uZBCDL4e3gl4CbnvejPV94DaGou8SpGjwsIrv7-togEnPW4s4WekxNmQZ24tOut_RZVN_Ug07-tPIrWbZJMFVYUm_tnyLAnX8oDoTiv-I7x-01tqeRONsJ6wKLd3QmoRrbL8U3FEmH6iXGZt_U8qu2kfxWKPdBznZ4zyalSnSanxNaO6UmZdpTyVUMsprmiBhudoMBBnd0W9_iOvrPNwvlmohdDwqx0YZuySA">
+<!-- Motivational Badge positioned inside top-right corner with subtle glass backdrop -->
+<div class="absolute top-4 right-4 z-20 text-right pointer-events-none select-none bg-white/80 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/60 shadow-sm">
+<div class="handwriting text-blue-700 font-bold text-sm leading-tight">
+                Skills · Training<br>
+<span class="text-brand-blue font-bold text-base">Placement &amp; Growth</span>
+</div>
+</div>
+<!-- Floating Bottom Badge cleanly inlined within the image frame -->
+<div class="absolute bottom-4 left-4 right-4 bg-[#07193b]/95 backdrop-blur-md rounded-2xl p-3.5 text-white shadow-xl border border-white/10 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-blue-600/30 border border-blue-400/40 flex items-center justify-center shrink-0 text-sky-400 text-lg">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+<div>
+<h4 class="text-sm font-bold leading-snug">From Training to Career</h4>
+<p class="text-[10px] text-blue-200/80 font-medium">100% Dedicated Guidance &amp; Support</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 4-Stat Proof Strip -->
+<div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6" data-purpose="hero-stats">
+<!-- Stat 1 -->
+<div class="bg-white border border-slate-100 shadow-subtle rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 text-xl">
+<i class="fa-solid fa-users"></i>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">5,000+</div>
+<div class="text-xs font-semibold text-slate-500">Trainees Trained</div>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-white border border-slate-100 shadow-subtle rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 text-xl">
+<i class="fa-solid fa-briefcase"></i>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">3,000+</div>
+<div class="text-xs font-semibold text-slate-500">Trainees Placed</div>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-white border border-slate-100 shadow-subtle rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 text-xl">
+<i class="fa-solid fa-building"></i>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">150+</div>
+<div class="text-xs font-semibold text-slate-500">Recruiting Companies</div>
+</div>
+</div>
+<!-- Stat 4 -->
+<div class="bg-white border border-slate-100 shadow-subtle rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0 text-xl">
+<i class="fa-solid fa-chart-line"></i>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">90%+</div>
+<div class="text-xs font-semibold text-slate-500">Placement Success Rate</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: PlacementHiringModelsSection -->
+<section class="py-14 bg-slate-50/60 border-t border-slate-100" data-purpose="placement-hiring-models">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="inline-block px-3.5 py-1 bg-blue-100 text-brand-blue rounded-full text-xs font-bold uppercase tracking-wider mb-2">
+          PLACEMENT HIRING MODELS
+        </div>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          Tailored Recruitment <span class="text-brand-blue">Pathways</span>
+</h2>
+<p class="text-sm text-slate-500 mt-2 max-w-2xl mx-auto leading-relaxed"><div><div><p class="">Connecting skilled professionals with leading employers across India through tailored placement, lateral hiring, and third-party workforce solutions.</p></div><div><div></div></div></div><div><div></div></div></p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1: On-Campus Placements -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-blue/50 shadow-card-hover flex flex-col justify-between group transition-all">
+<div>
+<div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+<h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-blue transition-colors">
+              On-Campus Placements
+            </h3>
+<p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+              Tailored campus hiring drives, built in partnership with top universities, connecting emerging graduates with leading employers.
+            </p>
+</div>
+<div class="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between">
+<span class="text-xs font-bold text-slate-700">University Cohorts</span>
+<a aria-label="Learn more about On-Campus Placements" class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brand-blue group-hover:text-white text-slate-600 flex items-center justify-center text-xs transition-colors" href="#contact">
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</div>
+<!-- Card 2: Off-Campus Placements -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-orange shadow-card-hover flex flex-col justify-between group relative overflow-hidden transition-all">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-amber-400"></div>
+<div>
+<div class="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center text-xl mb-5">
+<i class="fa-solid fa-briefcase"></i>
+</div>
+<h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-orange transition-colors">
+              Off-Campus Placements
+            </h3>
+<p class="text-xs sm:text-sm text-slate-500 leading-relaxed"><div><p class="">Supporting the transition from candidate discovery to employment through structured evaluation, role alignment, and end-to-end placement coordination.</p></div><p></p></p>
+</div>
+<div class="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between">
+<span class="text-xs font-bold text-slate-700">Direct Employer Access</span>
+<a aria-label="Learn more about Off-Campus Placements" class="w-8 h-8 rounded-full bg-orange-50 group-hover:bg-brand-orange group-hover:text-white text-brand-orange flex items-center justify-center text-xs transition-colors" href="#contact">
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</div>
+<!-- Card 3: Job Fairs -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-purple-600 shadow-card-hover flex flex-col justify-between group transition-all">
+<div>
+<div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl mb-5">
+<i class="fa-solid fa-users"></i>
+</div>
+<h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-purple-600 transition-colors">
+              Job Fairs
+            </h3>
+<p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+              Interactive hiring events that bring dozens of vetted recruiters together for on-the-spot interviews and offers.
+            </p>
+</div>
+<div class="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between">
+<span class="text-xs font-bold text-slate-700">Rapid Placement Cycles</span>
+<a aria-label="Learn more about Job Fairs" class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-purple-600 group-hover:text-white text-slate-600 flex items-center justify-center text-xs transition-colors" href="#contact">
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: PlacementHiringModelsSection -->
+<!-- BEGIN: RecruitingCompaniesSection -->
+<section class="py-12 bg-white" data-purpose="partner-logos">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div>
+<div class="inline-block px-3 py-1 bg-blue-50 text-brand-blue rounded-full text-xs font-bold uppercase tracking-wider mb-2">
+            OUR RECRUITING COMPANIES
+          </div>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Our Trainees Work at <span class="text-brand-blue">Leading Companies</span></h2>
+<p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl font-normal">Our trainees have been placed with organizations across multiple industries, reflecting the breadth of opportunities available through our training and placement ecosystem.</p>
+</div>
+<div>
+<a class="inline-flex items-center gap-2 px-4 py-2.5 border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white rounded-lg text-xs font-bold transition-all shadow-sm" href="#contact"><span class="leading-none">View All Companies</span><i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+</div>
+</div>
+<!-- Logos Modern Clean Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5 sm:gap-4">
+<!-- TCS -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div>
+<span class="text-xl font-black tracking-tight text-[#e01e2b]">tcs</span>
+<span class="block text-[8px] uppercase tracking-wider font-semibold text-slate-500">Tata Consultancy Services</span>
+</div>
+</div>
+<!-- Tech Mahindra -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-base font-extrabold text-[#d2232a] tracking-tight">Tech<br><span class="text-slate-800 font-semibold">Mahindra</span></span>
+</div>
+<!-- [24]7.ai -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-lg font-black text-slate-900">[24]7<span class="text-brand-orange">.ai</span></span>
+</div>
+<!-- Wipro -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex items-center gap-1.5">
+<span class="text-xl font-black tracking-tighter text-slate-800">wipro</span>
+<div class="w-3 h-3 rounded-full bg-gradient-to-tr from-green-500 via-yellow-400 to-purple-600"></div>
+</div>
+</div>
+<!-- HCL -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-2xl font-black italic tracking-wider text-[#006cb4]">HCL</span>
+</div>
+<!-- Accenture -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-base font-bold text-slate-900 tracking-tight">accenture<span class="text-[#a100ff] font-extrabold">&gt;</span></span>
+</div>
+<!-- Capgemini -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex items-center gap-1.5">
+<span class="text-sm font-extrabold text-[#0070ad]">Capgemini</span>
+<i class="fa-solid fa-gem text-xs text-[#1f87c2]"></i>
+</div>
+</div>
+<!-- Cognizant -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex items-center gap-1 text-[#105697] font-bold text-sm">
+<i class="fa-solid fa-layer-group text-xs text-sky-500"></i>
+<span class="">Cognizant</span>
+</div>
+</div>
+<!-- Infosys -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-lg font-bold text-[#007cc3] tracking-wide">Infosys<sup class="text-[9px]">®</sup></span>
+</div>
+<!-- Toppr -->
+
+<!-- Muthoot Finance -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex flex-col items-center">
+<span class="w-6 h-6 rounded-full bg-[#e31e24] text-white flex items-center justify-center text-xs font-black mb-0.5">M</span>
+<span class="text-[9px] font-black uppercase text-[#e31e24] leading-tight">Muthoot Finance</span>
+</div>
+</div>
+<!-- Sakthi Auto Component Limited -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex flex-col items-center">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="w-5 h-5 rounded bg-[#d2232a] text-white flex items-center justify-center text-[10px] font-black">S</span>
+<span class="text-xs font-black tracking-tight text-slate-900 uppercase">SAKTHI AUTO</span>
+</div>
+<span class="text-[8px] uppercase tracking-wider font-semibold text-slate-500">Component Limited</span>
+</div>
+</div>
+<!-- Zoho -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="flex items-center gap-1">
+<span class="w-4 h-4 rounded bg-[#e84335] text-white font-bold text-[9px] flex items-center justify-center">Z</span>
+<span class="w-4 h-4 rounded bg-[#34a853] text-white font-bold text-[9px] flex items-center justify-center">O</span>
+<span class="w-4 h-4 rounded bg-[#4285f4] text-white font-bold text-[9px] flex items-center justify-center">H</span>
+<span class="w-4 h-4 rounded bg-[#fbbc05] text-white font-bold text-[9px] flex items-center justify-center">O</span>
+</div>
+</div>
+<!-- Amazon -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="text-slate-900 font-extrabold text-lg flex flex-col items-center">
+<span class="">amazon</span>
+<div class="w-8 h-1 bg-[#ff9900] rounded-full -mt-1"></div>
+</div>
+</div>
+<!-- HP -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<div class="w-10 h-10 rounded-full bg-[#0096d6] text-white flex items-center justify-center italic font-black text-xl">
+            hp
+          </div>
+</div>
+<!-- IBM -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-2xl font-black text-[#1f70c1] tracking-widest font-mono">IBM</span>
+</div>
+<!-- Virtusa -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-base font-bold text-[#006699] tracking-wider">virtusa</span>
+</div>
+<!-- Sutherland -->
+<div class="bg-white border border-slate-200/80 rounded-xl p-4 h-24 flex items-center justify-center text-center shadow-subtle hover:border-blue-400 transition-colors">
+<span class="text-sm font-bold text-[#f25c05] tracking-tight">sutherland</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: RecruitingCompaniesSection -->
+<!-- BEGIN: OfferLettersSection -->
+<section class="py-14 bg-slate-50/60 border-y border-slate-100" data-purpose="offer-letter-proofs">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div><div class="inline-block px-3 py-1 bg-blue-100/70 text-brand-blue rounded-full text-xs font-bold uppercase tracking-wider mb-2">REAL SUCCESS PROOFS</div>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Our Talent <span class="text-brand-blue">Stories</span></h2>
+<p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl font-normal">Explore real career breakthroughs and offer milestones achieved by our trainees through industry-focused mentoring and recruitment support.</p></div>
+<div>
+<a class="inline-flex items-center gap-2 px-4 py-2.5 border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white rounded-lg text-xs font-bold transition-all shadow-sm" href="#contact"><span class="leading-none">View More Offer Letters</span><i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+</div>
+</div>
+<!-- Offer Letters Carousel Grid Container -->
+<div class="relative">
+<button aria-label="Previous Offer Letter" class="hidden xl:flex absolute -left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-slate-200 shadow-md items-center justify-center text-slate-600 hover:text-brand-blue hover:scale-105 transition-all">
+<i class="fa-solid fa-chevron-left text-xs"></i>
+</button>
+<button aria-label="Next Offer Letter" class="hidden xl:flex absolute -right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-slate-200 shadow-md items-center justify-center text-slate-600 hover:text-brand-blue hover:scale-105 transition-all">
+<i class="fa-solid fa-chevron-right text-xs"></i>
+</button>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Letter 1: Topper Technologies -->
+<div class="bg-white rounded-2xl p-4 shadow-subtle border border-slate-200/90 hover:border-brand-blue transition-all group flex flex-col justify-between">
+<div>
+<div class="w-full h-56 bg-slate-50 border border-slate-200 rounded-lg p-3 relative overflow-hidden mb-3.5 group-hover:shadow-inner transition-all">
+<div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
+<span class="text-[9px] font-bold text-slate-400 uppercase">OFFER OF EMPLOYMENT</span>
+<span class="text-xs font-bold text-slate-800">toppr</span>
+</div>
+<div class="space-y-1.5 opacity-80">
+<div class="h-2 bg-slate-300 rounded w-3/4"></div>
+<div class="h-2 bg-slate-200 rounded w-full"></div>
+<div class="h-2 bg-slate-200 rounded w-5/6"></div>
+<div class="h-2 bg-slate-200 rounded w-4/5"></div>
+<div class="mt-4 border border-slate-200 rounded p-1.5 bg-white text-[8px] text-slate-400">
+<div class="flex justify-between border-b border-slate-100 pb-1 font-semibold text-slate-600">
+<span class="">Component</span>
+<span class="">Amount (INR)</span>
+</div>
+<div class="flex justify-between py-0.5">
+<span class="">Basic Salary</span>
+<span class="">Rs. 38,500</span>
+</div>
+<div class="flex justify-between py-0.5">
+<span class="">HRA &amp; Allowances</span>
+<span class="">Rs. 14,200</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-emerald-600 font-bold text-[10px] bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+<i class="fa-solid fa-circle-check mr-1"></i>Verified Placement
+                </div>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-brand-blue transition-colors">Topper Technologies</h3>
+<p class="text-xs text-slate-500 font-medium mt-0.5">Assistant Consultant, Business Development Executive</p>
+</div>
+</div>
+<!-- Letter 2: Tech Mahindra -->
+<div class="bg-white rounded-2xl p-4 shadow-subtle border border-slate-200/90 hover:border-brand-blue transition-all group flex flex-col justify-between">
+<div>
+<div class="w-full h-56 bg-slate-50 border border-slate-200 rounded-lg p-3 relative overflow-hidden mb-3.5 group-hover:shadow-inner transition-all">
+<div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
+<span class="text-[9px] font-bold text-slate-400 uppercase">APPOINTMENT LETTER</span>
+<span class="text-xs font-bold text-[#d2232a]">Tech Mahindra</span>
+</div>
+<div class="space-y-1.5 opacity-80">
+<div class="h-2 bg-slate-300 rounded w-2/3"></div>
+<div class="h-2 bg-slate-200 rounded w-full"></div>
+<div class="h-2 bg-slate-200 rounded w-11/12"></div>
+<div class="h-2 bg-slate-200 rounded w-4/5"></div>
+<div class="mt-4 border border-slate-200 rounded p-1.5 bg-white text-[8px] text-slate-400">
+<div class="flex justify-between border-b border-slate-100 pb-1 font-semibold text-slate-600">
+<span class="">Designation</span>
+<span class="">Assoc. Engineer</span>
+</div>
+<div class="flex justify-between py-0.5">
+<span class="">CTC (Annual)</span>
+<span class="">Competitive MNC</span>
+</div>
+<div class="flex justify-between py-0.5">
+<span class="">Joining Location</span>
+<span class="">Bengaluru / Pune</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-emerald-600 font-bold text-[10px] bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+<i class="fa-solid fa-circle-check mr-1"></i>Verified Placement
+                </div>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-brand-blue transition-colors">Tech Mahindra</h3>
+<p class="text-xs text-slate-500 font-medium mt-0.5">Associate Engineer</p>
+</div>
+</div>
+<!-- Letter 3: Muthoot Finance -->
+<div class="bg-white rounded-2xl p-4 shadow-subtle border border-slate-200/90 hover:border-brand-blue transition-all group flex flex-col justify-between">
+<div>
+<div class="w-full h-56 bg-slate-50 border border-slate-200 rounded-lg p-3 relative overflow-hidden mb-3.5 group-hover:shadow-inner transition-all">
+<div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
+<span class="text-[9px] font-bold text-slate-400 uppercase">OFFICIAL JOINING</span>
+<span class="text-xs font-bold text-[#e31e24]">Muthoot Fin.</span>
+</div>
+<div class="space-y-1.5 opacity-80">
+<div class="h-2 bg-slate-300 rounded w-1/2"></div>
+<div class="h-2 bg-slate-200 rounded w-full"></div>
+<div class="h-2 bg-slate-200 rounded w-5/6"></div>
+<div class="h-2 bg-slate-200 rounded w-3/4"></div>
+<div class="mt-8 bg-red-600 h-3 rounded-xs opacity-90 flex items-center justify-center text-[7px] text-white uppercase font-bold tracking-widest">
+                    CONFIRMED POSITION
+                  </div>
+</div>
+<div class="absolute bottom-2 right-2 text-emerald-600 font-bold text-[10px] bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+<i class="fa-solid fa-circle-check mr-1"></i>Verified Placement
+                </div>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-brand-blue transition-colors">Muthoot Finance</h3>
+<p class="text-xs text-slate-500 font-medium mt-0.5">Junior Relationship Executive</p>
+</div>
+</div>
+<!-- Letter 4: 24/7 Customer Pvt. Ltd. -->
+<div class="bg-white rounded-2xl p-4 shadow-subtle border border-slate-200/90 hover:border-brand-blue transition-all group flex flex-col justify-between">
+<div>
+<div class="w-full h-56 bg-slate-50 border border-slate-200 rounded-lg p-3 relative overflow-hidden mb-3.5 group-hover:shadow-inner transition-all">
+<div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
+<span class="text-[9px] font-bold text-slate-400 uppercase">OFFER LETTER</span>
+<span class="text-xs font-black text-slate-900">[24]7<span class="text-brand-orange">.ai</span></span>
+</div>
+<div class="space-y-1.5 opacity-80">
+<div class="h-2 bg-slate-300 rounded w-3/5"></div>
+<div class="h-2 bg-slate-200 rounded w-full"></div>
+<div class="h-2 bg-slate-200 rounded w-4/5"></div>
+<div class="mt-4 border border-slate-200 rounded p-1.5 bg-amber-50/50 text-[8px] text-slate-600">
+<div class="flex justify-between border-b border-slate-200 pb-0.5 font-bold">
+<span class="">Role</span>
+<span class="">Advisor L1</span>
+</div>
+<div class="flex justify-between py-0.5 text-slate-500">
+<span class="">Shift Support</span>
+<span class="">Global Processes</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-emerald-600 font-bold text-[10px] bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+<i class="fa-solid fa-circle-check mr-1"></i>Verified Placement
+                </div>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-brand-blue transition-colors">[24]7 Customer Pvt. Ltd.</h3>
+<p class="text-xs text-slate-500 font-medium mt-0.5">Advisor I</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: OfferLettersSection -->
+<!-- BEGIN: StudentReviewsSection -->
+<section class="py-14 bg-white" data-purpose="student-reviews">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<div class="inline-block px-3 py-1 bg-blue-100/70 text-brand-blue rounded-full text-xs font-bold uppercase tracking-wider mb-2">TRAINEE REVIEWS</div>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">What Our <span class="text-brand-blue">Candidates Say</span></h2>
+<p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl font-normal leading-relaxed">Authentic feedback from our trainees, sharing their learning experiences, skill development, and career progression.</p>
+</div>
+<div>
+<a class="inline-flex items-center gap-2 px-4 py-2.5 border border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white rounded-lg text-xs font-bold transition-all shadow-sm" href="#contact"><span class="leading-none">View More Reviews</span><i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Review 1: T. Dinesh Kumar -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-blue/50 shadow-card-hover flex flex-col justify-between"><div class="">
+  <div class="inline-block px-2.5 py-1 bg-blue-50 text-brand-blue rounded-full text-[11px] font-bold uppercase tracking-wide mb-3">Career Transition</div>
+  <p class="text-sm text-slate-600 leading-relaxed font-normal mb-4">"The technical guidance and structured mock interviews completely changed my confidence level. I learned how to address core technical challenges and successfully cleared interviews for my role."</p>
+</div>
+<div class="border-t border-slate-100 pt-4">
+  <h3 class="font-bold text-slate-900 text-sm leading-snug">T. Dinesh Kumar</h3>
+  <p class="text-xs text-brand-blue font-semibold mt-0.5">Tech Mahindra</p>
+  <p class="text-[11px] text-slate-500 font-medium">Associate Engineer</p>
+  <div class="flex items-center gap-1 text-amber-400 text-xs mt-2.5">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+</div></div>
+<!-- Review 2: Sangeetha M -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-blue/50 shadow-card-hover flex flex-col justify-between"><div class="">
+  <div class="inline-block px-2.5 py-1 bg-orange-50 text-brand-orange rounded-full text-[11px] font-bold uppercase tracking-wide mb-3">Remarkable Success</div>
+  <p class="text-sm text-slate-600 leading-relaxed font-normal mb-4">"Personalized resume mentoring and industry-driven presentation modules gave me the edge I needed. The team's active employer connect made landing my dream opportunity seamless."</p>
+</div>
+<div class="border-t border-slate-100 pt-4">
+  <h3 class="font-bold text-slate-900 text-sm leading-snug">Sangeetha M</h3>
+  <p class="text-xs text-brand-blue font-semibold mt-0.5">Sakthi Auto Component Limited</p>
+  <p class="text-[11px] text-slate-500 font-medium">Business Development Executive</p>
+  <div class="flex items-center gap-1 text-amber-400 text-xs mt-2.5">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+</div></div>
+<!-- Review 3: Akash Kumar Asokan -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-blue/50 shadow-card-hover flex flex-col justify-between"><div class="">
+  <div class="inline-block px-2.5 py-1 bg-purple-50 text-purple-600 rounded-full text-[11px] font-bold uppercase tracking-wide mb-3">Dedicated Effort &amp; Growth</div>
+  <p class="text-sm text-slate-600 leading-relaxed font-normal mb-4">"From communication coaching to real-world corporate process orientation, Evolution Careers provided exactly what fresh graduates need to stand out in competitive screening rounds."</p>
+</div>
+<div class="border-t border-slate-100 pt-4">
+  <h3 class="font-bold text-slate-900 text-sm leading-snug">Akash Kumar Asokan</h3>
+  <p class="text-xs text-brand-blue font-semibold mt-0.5">24/7 Customer Pvt. Ltd.</p>
+  <p class="text-[11px] text-slate-500 font-medium">Advisor I</p>
+  <div class="flex items-center gap-1 text-amber-400 text-xs mt-2.5">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+</div></div>
+<!-- Review 4: R. Bharathi -->
+<div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-subtle hover:border-brand-blue/50 shadow-card-hover flex flex-col justify-between"><div class="">
+  <div class="inline-block px-2.5 py-1 bg-emerald-50 text-emerald-600 rounded-full text-[11px] font-bold uppercase tracking-wide mb-3">Dream Placement</div>
+  <p class="text-sm text-slate-600 leading-relaxed font-normal mb-4">"The continuous assessment support and one-on-one interview guidance gave me full clarity. I am delighted to step into a leading banking &amp; finance organization right after my course!"</p>
+</div>
+<div class="border-t border-slate-100 pt-4">
+  <h3 class="font-bold text-slate-900 text-sm leading-snug">R. Bharathi</h3>
+  <p class="text-xs text-brand-blue font-semibold mt-0.5">Muthoot Finance</p>
+  <p class="text-[11px] text-slate-500 font-medium">Junior Relationship Executive</p>
+  <div class="flex items-center gap-1 text-amber-400 text-xs mt-2.5">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+</div></div>
+</div>
+</div>
+</section>
+<!-- END: StudentReviewsSection -->
+<!-- BEGIN: PlacementProcessSection -->
+<section class="py-14 bg-slate-50/60 border-t border-slate-100" data-purpose="placement-roadmap" id="placement-process">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="inline-block px-3.5 py-1 bg-blue-100 text-brand-blue rounded-full text-xs font-bold uppercase tracking-wider mb-2">OUR PLACEMENT SUPPORT PROCESS</div>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">A Step-by-Step Path to <span class="text-brand-blue">Your Career</span></h2>
+<p class="text-sm text-slate-500 mt-1 max-w-2xl mx-auto leading-relaxed">From skill development to career opportunity alignment, we provide structured support to enhance employability and strengthen recruitment readiness.</p>
+</div>
+<!-- 5-Step Process Roadmap -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4 relative">
+<!-- Step 1 -->
+<div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-subtle text-center flex flex-col items-center relative">
+<div class="w-12 h-12 rounded-full bg-[#1e88e5] text-white flex items-center justify-center font-black text-sm mb-3 shadow-md shadow-blue-500/20">
+            01
+          </div>
+<div class="w-8 h-8 rounded-lg bg-blue-50 text-brand-blue flex items-center justify-center mb-2 text-sm">
+<i class="fa-solid fa-book-open"></i>
+</div>
+<h3 class="text-sm font-bold text-slate-900 mb-1">Upskilling</h3>
+<p class="text-xs text-slate-500 font-normal leading-relaxed">
+            Industry-relevant technical and professional skills aligned with current Industry hiring requirements.
+          </p>
+<!-- Connector Arrow for Desktop -->
+<div class="hidden md:block absolute -right-3 top-1/2 -translate-y-1/2 z-10 text-slate-300 text-xs">
+<i class="fa-solid fa-chevron-right"></i>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-subtle text-center flex flex-col items-center relative">
+<div class="w-12 h-12 rounded-full bg-[#ff6f00] text-white flex items-center justify-center font-black text-sm mb-3 shadow-md shadow-orange-500/20">02</div>
+<div class="w-8 h-8 rounded-lg bg-orange-50 text-[#ff6f00] flex items-center justify-center mb-2 text-sm"><i class="fa-solid fa-user-group"></i></div>
+<h3 class="text-sm font-bold text-slate-900 mb-1">Career Counselling &amp; Guidance</h3>
+<p class="text-xs text-slate-500 font-normal leading-relaxed">Receive personalized career guidance, identify skill gaps, and align your strengths with suitable job opportunities.</p>
+<div class="hidden md:block absolute -right-3 top-1/2 -translate-y-1/2 z-10 text-slate-300 text-xs"><i class="fa-solid fa-chevron-right"></i></div>
+</div>
+<!-- Step 3 -->
+<div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-subtle text-center flex flex-col items-center relative">
+<div class="w-12 h-12 rounded-full bg-[#ab47bc] text-white flex items-center justify-center font-black text-sm mb-3 shadow-md shadow-purple-500/20">
+            03
+          </div>
+<div class="w-8 h-8 rounded-lg bg-purple-50 text-[#ab47bc] flex items-center justify-center mb-2 text-sm">
+<i class="fa-solid fa-city"></i>
+</div>
+<h3 class="text-sm font-bold text-slate-900 mb-1">Company Connect</h3>
+<p class="text-xs text-slate-500 font-normal leading-relaxed">Gain Access to relevant recruitment opportunities through our employer and hiring network.
+          </p>
+<!-- Connector Arrow -->
+<div class="hidden md:block absolute -right-3 top-1/2 -translate-y-1/2 z-10 text-slate-300 text-xs">
+<i class="fa-solid fa-chevron-right"></i>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-subtle text-center flex flex-col items-center relative">
+<div class="w-12 h-12 rounded-full bg-[#00bfa5] text-white flex items-center justify-center font-black text-sm mb-3 shadow-md shadow-teal-500/20">04</div>
+<div class="w-8 h-8 rounded-lg bg-teal-50 text-[#00bfa5] flex items-center justify-center mb-2 text-sm"><i class="fa-solid fa-comments"></i></div>
+<h3 class="text-sm font-bold text-slate-900 mb-1">Professional Edge</h3>
+<p class="text-xs text-slate-500 font-normal leading-relaxed">AI-powered mock interviews, role-specific interview simulations, and personalized performance analytics to enhance interview readiness.</p>
+<div class="hidden md:block absolute -right-3 top-1/2 -translate-y-1/2 z-10 text-slate-300 text-xs"><i class="fa-solid fa-chevron-right"></i></div>
+</div>
+<!-- Step 5 -->
+<div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-subtle text-center flex flex-col items-center relative">
+<div class="w-12 h-12 rounded-full bg-[#f06292] text-white flex items-center justify-center font-black text-sm mb-3 shadow-md shadow-pink-500/20">
+            05
+          </div>
+<div class="w-8 h-8 rounded-lg bg-pink-50 text-[#f06292] flex items-center justify-center mb-2 text-sm">
+<i class="fa-solid fa-award"></i>
+</div>
+<h3 class="text-sm font-bold text-slate-900 mb-1">Placement &amp; Beyond</h3>
+<p class="text-xs text-slate-500 font-normal leading-relaxed">
+            Support throughout your recruitment journey, with continued career guidance wherever applicable.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: PlacementProcessSection -->
+<!-- BEGIN: ConversionAndEnquirySection -->
+<section class="py-14 bg-white" data-purpose="enquiry-conversion" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Left Col: Deep Navy Callout Card -->
+<div class="lg:col-span-6 bg-gradient-to-br from-[#06152d] via-[#091a38] to-[#040d1e] rounded-3xl p-8 sm:p-10 text-white relative overflow-hidden flex flex-col justify-between shadow-xl">
+<!-- Subtle background circular glow -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10">
+<!-- Image showcase card with rounded edges -->
+<div class="mb-6 rounded-2xl overflow-hidden border border-white/10 shadow-lg relative bg-slate-900">
+<img alt="Candidate consulting with career advisors in modern corporate office" class="w-full h-48 object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh8IWPyLAlIMyiRVONkqpvwjRB77qH2fRYYDss8-gGlCuqdnc2M1lGkwqaolJONDfAV2rS1LCiJdiW3WdNqzvyUISGkjGs0gNMl_k6XPrcZOnXsnH4xYr5F3r8MXc7mq8ujSP8_P18XCBJMOzrKuv4y9Kl87U9rj77GGQ0JfIKBysARr2-QKSYBb-zkZNuX-LUF_b6VcEL7eEfLE-1WnSewm9LXiV1QSfgsj05auBmlb9yAV1fBEB7qw">
+<div class="absolute inset-0 bg-gradient-to-t from-[#06152d]/80 via-transparent to-transparent pointer-events-none"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="handwriting text-cyan-400 text-base font-bold bg-[#07193b]/80 px-2.5 py-1 rounded-lg backdrop-blur-sm">YOUR JOURNEY STARTS HERE</span>
+</div>
+</div>
+<div class="mb-3">
+<h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
+                Your Success <span class="text-sky-400">Could Be Next</span>
+</h3>
+</div>
+<p class="text-slate-300 text-sm leading-relaxed mb-6 max-w-md font-normal">
+              Build your skills, strengthen your profile, prepare with confidence, and explore relevant opportunities through our career and placement ecosystem.
+            </p>
+</div>
+<div class="relative z-10 pt-2">
+<a class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-lg transition-all gap-2" href="#enquiry-form">
+<span class="">Enquire About Placements</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+<div class="mt-4 flex items-center gap-2 text-xs text-slate-400 font-medium">
+<i class="fa-solid fa-shield-halved text-emerald-400"></i>
+<span class="">Access verified corporate and partner opportunities</span>
+</div>
+</div>
+</div>
+<!-- Right Col: Clean Structured Form -->
+<div class="lg:col-span-6 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-subtle flex flex-col justify-between" id="enquiry-form">
+<div>
+<h3 class="text-xl font-bold text-slate-900 tracking-tight mb-1">
+              Speak to Our Placement Team
+            </h3>
+<p class="text-xs text-slate-500 mb-6">
+              Fill in your details and our career team will contact you with relevant guidance and available opportunities.
+            </p>
+<form class="space-y-4" data-purpose="placement-lead-form" onsubmit="event.preventDefault();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Full Name Input -->
+<div>
+<label class="block text-xs font-bold text-slate-700 mb-1.5" for="full_name">
+                    Full Name <span class="text-brand-orange">*</span>
+</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue text-sm text-slate-800 placeholder-slate-400 transition-colors" id="full_name" placeholder="Enter your full name" required="" type="text">
+</div>
+<!-- Phone Input -->
+<div>
+<label class="block text-xs font-bold text-slate-700 mb-1.5" for="phone_number">
+                    Phone / Mobile <span class="text-brand-orange">*</span>
+</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue text-sm text-slate-800 placeholder-slate-400 transition-colors" id="phone_number" placeholder="Enter your phone number" required="" type="tel">
+</div>
+</div>
+<!-- Email Input -->
+<div>
+<label class="block text-xs font-bold text-slate-700 mb-1.5" for="email_address">
+                  Email <span class="text-brand-orange">*</span>
+</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue text-sm text-slate-800 placeholder-slate-400 transition-colors" id="email_address" placeholder="Enter your email address" required="" type="email">
+</div>
+<!-- Dropdown Select -->
+<div>
+<label class="block text-xs font-bold text-slate-700 mb-1.5" for="course_select">
+                  Course / Service Interested In
+                </label>
+<select class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue text-sm text-slate-700 transition-colors" id="course_select">
+<option value="">Select option</option>
+<option value="software-dev">Full Stack Software Development</option>
+<option value="data-analytics">Data Analytics &amp; AI</option>
+<option value="digital-marketing">Digital Marketing Services</option>
+<option value="cloud-computing">Cloud Computing &amp; DevOps</option>
+<option value="business-development">Corporate Business Executive</option>
+</select>
+</div>
+<!-- Form Submit Button -->
+<div class="pt-2">
+<button class="w-full py-3 px-6 rounded-lg text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-md transition-all flex items-center justify-center gap-2" type="submit">
+<span class="">Send Message</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</button>
+</div>
+</form>
+</div>
+<div class="pt-4 text-center">
+<span class="text-[11px] text-slate-400">
+<i class="fa-solid fa-lock text-[10px] mr-1"></i> Your information is kept confidential and used only to respond to your enquiry.
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ConversionAndEnquirySection -->
+</main>
+<!-- BEGIN: MainFooter -->
+<footer class="bg-[#0b132b] text-slate-300 pt-16 pb-12 border-t border-slate-800" data-purpose="site-footer">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+<!-- Footer Column 1: Brand Info -->
+<div class="lg:col-span-4 space-y-4">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 flex items-center justify-center shrink-0">
+<svg class="w-9 h-9" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 7L20 27L32 7" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"></path>
+<path d="M13 8L20 21L27 8" stroke="#ea580c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path>
+<path d="M20 27V35" stroke="#0284c7" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<div class="text-lg font-black tracking-tight text-white leading-none">EVOLUTION <span class="text-[#ea580c]">CAREERS</span></div>
+<span class="text-[8px] font-bold tracking-widest text-slate-400 mt-1 uppercase">SKILLS TODAY. BETTER TOMORROW.</span>
+</div>
+</div>
+<p class="text-xs text-slate-400 leading-relaxed font-normal max-w-sm">Evolution Careers — Empowering professionals, trainees, and businesses with industry-relevant skills, career guidance, and placement opportunities that support long-term career growth.</p>
+<div class="flex items-center space-x-3 pt-2">
+<a aria-label="LinkedIn" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-blue text-slate-300 hover:text-white flex items-center justify-center text-xs transition-colors" href="#">
+<i class="fa-brands fa-linkedin-in"></i>
+</a>
+<a aria-label="Twitter / X" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-blue text-slate-300 hover:text-white flex items-center justify-center text-xs transition-colors" href="#">
+<i class="fa-brands fa-x-twitter"></i>
+</a>
+<a aria-label="Instagram" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-blue text-slate-300 hover:text-white flex items-center justify-center text-xs transition-colors" href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a aria-label="YouTube" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-blue text-slate-300 hover:text-white flex items-center justify-center text-xs transition-colors" href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+</div>
+<!-- Footer Column 2: Quick Links -->
+<div class="lg:col-span-2 space-y-3">
+<h4 class="text-xs font-bold uppercase tracking-wider text-white">Quick Links</h4>
+<ul class="space-y-2 text-xs text-slate-400">
+<li class=""><a class="hover:text-white transition-colors" href="#">Home</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">About Us</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Digital Services</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Career Programs</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<!-- Footer Column 3: Digital Services -->
+<div class="lg:col-span-3 space-y-3">
+<h4 class="text-xs font-bold uppercase tracking-wider text-white">Digital Services</h4>
+<ul class="space-y-2 text-xs text-slate-400">
+<li class=""><a class="hover:text-white transition-colors" href="#">Website Development</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Search Engine Optimization</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Branding &amp; Creative Design</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Social Media Marketing</a></li>
+<li class=""><a class="hover:text-white transition-colors" href="#">Analytics &amp; Reporting</a></li>
+</ul>
+</div>
+<!-- Footer Column 4: Get In Touch -->
+<div class="lg:col-span-3 space-y-3">
+<h4 class="text-xs font-bold uppercase tracking-wider text-white">Get In Touch</h4>
+<ul class="space-y-2.5 text-xs text-slate-400">
+<li class="flex items-start gap-2.5">
+<i class="fa-solid fa-location-dot text-brand-orange mt-0.5"></i>
+<span class="">Corporate Office: Knowledge Park Road, Tech Hub</span>
+</li>
+<li class="flex items-center gap-2.5">
+<i class="fa-solid fa-phone text-brand-orange"></i>
+<span class="">+91 98765 43210</span>
+</li>
+<li class="flex items-center gap-2.5">
+<i class="fa-solid fa-envelope text-brand-orange"></i>
+<span class="">info@evolutioncareers.com</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Footer Bottom Copyright & Legal -->
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+<div class="">
+        © 2026 Evolution Careers. All rights reserved.
+      </div>
+<div class="flex items-center space-x-6">
+<a class="hover:text-slate-400 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-slate-400 transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-slate-400 transition-colors" href="#">Cookie Policy</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+
+
+</body></html>
